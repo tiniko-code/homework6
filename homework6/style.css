@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.body {
+  height: 1000vh;
+  background-color: #ecf2f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bigbox {
+  width: 1440px;
+  height: 900px;
+  background-color: #ecf2f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main {
+  width: 1110px;
+  height: 572px;
+  background-color: #ecf2f8;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-areas:
+    "daniel daniel jonathan kira "
+    "jeanette patrick patrick kira";
+  gap: 30px;
+}
+
+.box1 {
+  background-color: #733fc8;
+  border-radius: 8px;
+  grid-area: daniel;
+  display: grid;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-content: flex-start;
+}
+.box2 {
+  background-color: #48556a;
+  border-radius: 8px;
+  grid-area: jonathan;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+.box3 {
+  background-color: #ffffff;
+  border-radius: 8px;
+  grid-area: kira;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+.box4 {
+  background-color: #ffffff;
+  border-radius: 8px;
+  grid-area: jeanette;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+
+.box5 {
+  background-color: #19202d;
+  border-radius: 8px;
+  grid-area: patrick;
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
+.dani {
+  display: flex;
+  justify-content: flex-start;
+  justify-items: flex-start;
+  align-items: flex-start;
+  flex-direction: row;
+  padding: 20px;
+  gap: 17px;
+}
+
+.text1 {
+  padding: 32px;
+  gap: 1px;
+}
+
+.jona {
+  display: flex;
+  justify-content: flex-start;
+  justify-items: flex-start;
+  align-items: flex-start;
+  flex-direction: row;
+  padding: 20px;
+  gap: 17px;
+}
+
+.text2 {
+  padding: 32px;
+  gap: 1px;
+}
+
+.kira {
+  display: flex;
+  justify-content: flex-start;
+  justify-items: flex-start;
+  align-items: flex-start;
+  flex-direction: row;
+  padding: 20px;
+  gap: 17px;
+}
+
+.text3 {
+  padding: 32px;
+  gap: 1px;
+}
+
+.jean {
+  display: flex;
+  justify-content: flex-start;
+  justify-items: flex-start;
+  align-items: flex-start;
+  flex-direction: row;
+  padding: 20px;
+  gap: 17px;
+}
+
+.text4 {
+  padding: 32px;
+  gap: 1px;
+}
+
+.pat {
+  display: flex;
+  justify-content: flex-start;
+  justify-items: flex-start;
+  align-items: flex-start;
+  flex-direction: row;
+  padding: 20px;
+  gap: 17px;
+}
+.text5 {
+  padding: 32px;
+  gap: 1px;
+}
